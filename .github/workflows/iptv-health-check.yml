@@ -1,0 +1,63 @@
+name: IPTV Health Check
+
+# 每 4 小时定时巡检开源 IPTV 直播源，产出干净的 dist/live.m3u 与 dist/live.json
+# 使用方式：把本文件放到仓库的 .github/workflows/iptv-health-check.yml，
+# 脚本放到 scripts/iptv-health-check.py（本目录即 scripts/，直接重命名/移动即可）。
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/iptv-health-check.py"
+      - ".github/workflows/iptv-health-check.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-health-check
+  cancel-in-progress: true
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg (提供 ffprobe 精准测活)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Run IPTV health check
+        run: |
+          python3 scripts/iptv-health-check.py --timeout 4 --workers 64 --out dist
+
+      - name: Commit updated playlist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/live.m3u dist/live.json || true
+          if git diff --cached --quiet; then
+            echo "直播源无变化，跳过提交"
+          else
+            git commit -m "chore(iptv): 自动巡检更新直播源 $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
+
+      - name: Upload artifact (备份，便于静态托管/下载)
+        uses: actions/upload-artifact@v4
+        with:
+          name: iptv-live-playlist
+          path: |
+            dist/live.m3u
+            dist/live.json
+          retention-days: 7
