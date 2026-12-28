@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T12:38:36Z",
-  "channelCount": 290,
-  "lineCount": 301,
+  "updatedAt": "2026-12-28T16:38:45Z",
+  "channelCount": 286,
+  "lineCount": 293,
   "stats": {
     "cctv": 13,
     "satellite": 8,
-    "other": 269,
-    "lines": 301
+    "other": 265,
+    "lines": 293
   },
   "channels": [
     {
@@ -23,6 +23,14 @@
       "mainstream": false,
       "urls": [
         "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8"
+      ]
+    },
+    {
+      "name": "CCTV4",
+      "group": "央视频道",
+      "mainstream": true,
+      "urls": [
+        "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8"
       ]
     },
     {
@@ -50,19 +58,19 @@
       ]
     },
     {
-      "name": "CCTV-StormMusic(1080p)",
+      "name": "CCTV-StormFootball(1080p)",
       "group": "央视频道",
       "mainstream": false,
       "urls": [
-        "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
+        "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub"
       ]
     },
     {
-      "name": "CCTV-NostalgiaTheater(1080p)",
+      "name": "CCTV-Health(1080p)",
       "group": "央视频道",
       "mainstream": false,
       "urls": [
-        "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub"
+        "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub"
       ]
     },
     {
@@ -74,11 +82,11 @@
       ]
     },
     {
-      "name": "CCTV-Billiards(1080p)",
+      "name": "CCTV-StormMusic(1080p)",
       "group": "央视频道",
       "mainstream": false,
       "urls": [
-        "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub"
+        "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
       ]
     },
     {
@@ -98,19 +106,11 @@
       ]
     },
     {
-      "name": "CCTV-StormFootball(1080p)",
+      "name": "CCTV-NostalgiaTheater(1080p)",
       "group": "央视频道",
       "mainstream": false,
       "urls": [
-        "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub"
-      ]
-    },
-    {
-      "name": "CCTV-Health(1080p)",
-      "group": "央视频道",
-      "mainstream": false,
-      "urls": [
-        "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub"
+        "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub"
       ]
     },
     {
@@ -150,7 +150,7 @@
       "group": "省级卫视",
       "mainstream": true,
       "urls": [
-        "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+        "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
         "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
       ]
     },
@@ -323,14 +323,6 @@
       ]
     },
     {
-      "name": "AMC音乐",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://AMChls.wns.live/hls/stream.m3u8"
-      ]
-    },
-    {
       "name": "AndoTV(1080p)",
       "group": "地方台",
       "mainstream": false,
@@ -359,7 +351,8 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://0472.org/hls/cgtn.m3u8"
+        "https://0472.org/hls/cgtn.m3u8",
+        "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
       ]
     },
     {
@@ -556,6 +549,14 @@
       ]
     },
     {
+      "name": "YichangSanxiaGeneralChannel",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8"
+      ]
+    },
+    {
       "name": "ZhejiangInternationalChannel",
       "group": "地方台",
       "mainstream": false,
@@ -608,7 +609,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+        "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
       ]
     },
     {
@@ -648,8 +649,8 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+        "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
       ]
     },
     {
@@ -669,27 +670,11 @@
       ]
     },
     {
-      "name": "云南娱乐",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8"
-      ]
-    },
-    {
-      "name": "云南都市",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://hwapi.yntv.net/62hdvf/rjwt14.m3u8"
-      ]
-    },
-    {
       "name": "云和新闻综合",
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed"
       ]
     },
     {
@@ -697,7 +682,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://live.zzyxxw.com:85/live/xwzh.m3u8"
+        "https://live.zzyxxw.com:2443/live/xwzh.m3u8"
       ]
     },
     {
@@ -717,19 +702,19 @@
       ]
     },
     {
-      "name": "任丘综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8"
-      ]
-    },
-    {
       "name": "余姚新闻综合",
       "group": "地方台",
       "mainstream": false,
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8"
+      ]
+    },
+    {
+      "name": "余姚综合",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?"
       ]
     },
     {
@@ -770,6 +755,14 @@
       "mainstream": false,
       "urls": [
         "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8"
+      ]
+    },
+    {
+      "name": "兵团五师双河影",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd"
       ]
     },
     {
@@ -893,14 +886,6 @@
       ]
     },
     {
-      "name": "名山综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8"
-      ]
-    },
-    {
       "name": "周星驰电影",
       "group": "地方台",
       "mainstream": false,
@@ -929,7 +914,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8"
+        "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8"
       ]
     },
     {
@@ -1005,27 +990,19 @@
       ]
     },
     {
+      "name": "安徽导视",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8"
+      ]
+    },
+    {
       "name": "寻秦记",
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://live.metshop.top/huya/30080146"
-      ]
-    },
-    {
-      "name": "封神榜",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://live.metshop.top/huya/29465849"
-      ]
-    },
-    {
-      "name": "射雕英雄传",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://live.metshop.top/huya/23824164"
+        "https://live.metshop.top/huya/29465848"
       ]
     },
     {
@@ -1105,7 +1082,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?"
+        "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8"
       ]
     },
     {
@@ -1121,7 +1098,15 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed"
+        "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8"
+      ]
+    },
+    {
+      "name": "开化新闻综合",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed"
       ]
     },
     {
@@ -1162,6 +1147,14 @@
       "mainstream": false,
       "urls": [
         "https://live.metshop.top/huya/21059577"
+      ]
+    },
+    {
+      "name": "成龙电影",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "https://live.metshop.top/huya/11342386"
       ]
     },
     {
@@ -1211,14 +1204,6 @@
       "mainstream": false,
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?"
-      ]
-    },
-    {
-      "name": "新昌新闻综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
       ]
     },
     {
@@ -1354,7 +1339,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8"
+        "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed"
       ]
     },
     {
@@ -1414,14 +1399,6 @@
       ]
     },
     {
-      "name": "汾西综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd"
-      ]
-    },
-    {
       "name": "沈腾电影",
       "group": "地方台",
       "mainstream": false,
@@ -1451,14 +1428,6 @@
       "mainstream": false,
       "urls": [
         "https://live.metshop.top/huya/23863804"
-      ]
-    },
-    {
-      "name": "泸县新闻综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8"
       ]
     },
     {
@@ -1507,8 +1476,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-        "http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
       ]
     },
     {
@@ -1516,8 +1484,8 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-        "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
+        "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8"
       ]
     },
     {
@@ -1533,8 +1501,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-        "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
       ]
     },
     {
@@ -1558,7 +1525,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?"
       ]
     },
     {
@@ -1566,7 +1533,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?"
       ]
     },
     {
@@ -1574,8 +1541,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-        "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
       ]
     },
     {
@@ -1591,7 +1557,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?"
       ]
     },
     {
@@ -1607,8 +1573,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
       ]
     },
     {
@@ -1624,7 +1589,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?"
       ]
     },
     {
@@ -1632,8 +1597,7 @@
       "group": "地方台",
       "mainstream": false,
       "urls": [
-        "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
-        "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8"
+        "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
       ]
     },
     {
@@ -1981,6 +1945,14 @@
       ]
     },
     {
+      "name": "苍南新闻综合",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8"
+      ]
+    },
+    {
       "name": "苏州4K",
       "group": "地方台",
       "mainstream": false,
@@ -1989,19 +1961,19 @@
       ]
     },
     {
+      "name": "苏州4k",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
+      ]
+    },
+    {
       "name": "苏州文化生活",
       "group": "地方台",
       "mainstream": false,
       "urls": [
         "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8"
-      ]
-    },
-    {
-      "name": "苏州新闻综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
       ]
     },
     {
@@ -2018,6 +1990,14 @@
       "mainstream": false,
       "urls": [
         "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8"
+      ]
+    },
+    {
+      "name": "荆门新闻综合",
+      "group": "地方台",
+      "mainstream": false,
+      "urls": [
+        "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8"
       ]
     },
     {
@@ -2101,7 +2081,7 @@
       ]
     },
     {
-      "name": "象山新闻综合",
+      "name": "象山综合",
       "group": "地方台",
       "mainstream": false,
       "urls": [
@@ -2165,7 +2145,7 @@
       ]
     },
     {
-      "name": "邯郸公共频道",
+      "name": "邯郸公共",
       "group": "地方台",
       "mainstream": false,
       "urls": [
@@ -2234,14 +2214,6 @@
       "mainstream": false,
       "urls": [
         "http://cm-wshls.homecdn.com/live/2aa50.m3u8"
-      ]
-    },
-    {
-      "name": "长子综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd"
       ]
     },
     {
@@ -2330,14 +2302,6 @@
       "mainstream": false,
       "urls": [
         "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8"
-      ]
-    },
-    {
-      "name": "龙游新闻综合",
-      "group": "地方台",
-      "mainstream": false,
-      "urls": [
-        "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
       ]
     }
   ]
